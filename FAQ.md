@@ -1,1 +1,0 @@
-Answers to common questions related to Ellaism.
