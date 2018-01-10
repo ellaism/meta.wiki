@@ -6,6 +6,7 @@ The Ellaism Dev Pool is used to keep the Dev Fund going, and other pools also do
   <li><a href="https://pool.ellaism.org">Ellaism Dev Mining Pool</a></li>
   <li><a href="http://ella.pool.sexy">Ellaism Pool Sexy</a> (2.5% of 0.25% mining fees)</li>
   <li><a href="http://ella.cryptobitpool.eu">Cryptobitpool</a> (25% of 0.1% mining fees)</li>
+  <li><a href="http://ella.cryptopools.info">cryptopools.info</a> (25% of 1% mining fees)</li>
 </ul>
 
 **Pools that Donate to Community Fund**
