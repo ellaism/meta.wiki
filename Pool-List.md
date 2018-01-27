@@ -36,4 +36,5 @@ Other pools may also have advantages in their setup or shares of mining fees. Co
   <li><a href="http://megapool.io/ella">MegaPool</a></li>
   <li><a href="https://ella.reidocoin.com.br/">Rei Do Coin</a></li>
   <li><a href="http://clona.ru">Clona.ru</a></li>
+  <li><a href="http://ell.baikalmine.com">BaikalMine</a></li>
 </ul>
