@@ -45,4 +45,5 @@ Other pools may also have advantages in their setup or shares of mining fees. Co
   <li><a href="http://ella.ldvpool.com">LDVPool</a></li>
   <li><a href="https://ella.solopool.org/">SoloPool</a></li>
   <li><a href="http://comining.io/">Comining</a></li>
+  <li><a href="http://ella.digipools.org/">DigiPools</a></li>
 </ul>
