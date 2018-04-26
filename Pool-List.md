@@ -19,6 +19,7 @@ Ellaism maintains its own fork of [open-ethereum-pool](https://github.com/ellais
 * [Cryptobitpool](http://ella.cryptobitpool.eu/)
 * [Ellaismpool.com](http://ellaismpool.com)
 * [Nonlocal](https://pool.nonlocal.ca)
+* [poolHUB](http://ella.poolhub.org/)
 
 **All Pools**
 
